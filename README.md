@@ -35,7 +35,7 @@ Certain display modes (such as MatCaps, shaded glossy modes, studio lighting, or
 2. Select the specific display mode from the list (e.g. *Shaded*, *MatCap*, or custom mode).
 3. In the left tree under the mode, select **Shading Settings** or **Custom Game Tools / Rendering Material**.
 4. Locate the **Environment** map slot or **Custom Object Attributes Settings**.
-5. Enable the **Environment** checkbox, set the desired intensity slider (e.g., `30%` - `100%`), click the browse button (`...`), and select your desired `.tif`, `.png`, or `.jpeg` map from the `MATCAP_TOON` folder or repo root.
+5. Enable the **Environment** checkbox, set the desired intensity slider (e.g., `30%` - `100%`), click the browse button (`...`), and select your desired `.tif`, `.png`, or `.jpeg` map from the `MATCAP_TOON` folder, `Matcaps` folder, or repo root.
 
 | Settings Dialog Configuration | Resulting Shading Preview |
 | :---: | :---: |
@@ -63,5 +63,6 @@ A complete visual index of all **53 environment maps, MatCaps, studio reflection
 - **Shaded & Contrast**: `Shaded`, `Shaded 5 Black`, `Shaded 6 (1)`, `Techniwhite`, `simple_bright`
 - **Stylized & Automotive**: `Badass 2`, `Car paint 2/3/4`, `Crackdown 12`, `Arctic`, `Artistic Styles`, `Slovak`, `konrad`
 - **Utility & Diagnostic**: `UV Checker`, `Wireframe`, `Ghosted`, `Miscellaneous`
+- **Additional MatCap Packs (`Matcaps/`)**: `23Minks Matcap Pack` (95 PNGs across Basics, Gem, Glass, Iridescent, Metal, Pearl, Rubber, Shine, Silk), `Dinzee's Pearl Matcaps` (13 PNGs)
 
 
