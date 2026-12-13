@@ -56,11 +56,11 @@ A complete visual index of all **53 environment maps, MatCaps, studio reflection
 
 ## Included Display Modes & Categories
 
-- **Bobi Series**: `Bobi`, `Bobi 15`, `Bobi 15 16 Brv`, `Bobi 16`, `BOBI X9`, `Bobi XX14`, `Bobi X23`, `Bobi X27`, `Bobi X28`, `Bobi X29`
+- **Bobi Series**: `Bobi`, `Bobi 15`, `Bobi 15 16 Brv`, `Bobi 16`, `BOBI X9`, `Bobi XX14`, `Bobi X23`, `Bobi X27`, `Bobi X28`, `Bobi X29`, `Bobi Ultra`
 - **Technical & Manga**: `Technical`, `Technical Ultra`, `Technical-Dark-Shadows`, `Technical-White-Shadows`, `Technicolor`, `Toon`, `Manga_OG`, `Technical_NK`, `Technical_NK_Invert`
 - **Rendered & Glossy**: `Rendered 2`, `Rendered 2X`, `Rendered 3`, `Rendered 4`, `Rendered 5`, `Rendered_NK`
 - **Light Lines Series**: `Light lines`, `Light lines 1, 2, 3`, `Light lines 4, 5`, `Light lines 6`, `Light lines NX`
-- **Shaded & Contrast**: `Shaded`, `Shaded 5 Black`, `Shaded 6 (1)`, `Techniwhite`, `simple_bright`
+- **Shaded & Contrast**: `Shaded`, `Shaded 5 Black`, `Shaded 6 (1)`, `Ciro Shading`, `Techniwhite`, `simple_bright`
 - **Stylized & Automotive**: `Badass 2`, `Car paint 2/3/4`, `Crackdown 12`, `Neon Monochrome`, `Arctic`, `Artistic Styles`, `Slovak`, `konrad`
 - **Utility & Diagnostic**: `UV Checker`, `Wireframe`, `Ghosted`, `Miscellaneous`
 - **Additional MatCap Packs (`Matcaps/`)**: `23Minks Matcap Pack` (95 PNGs across Basics, Gem, Glass, Iridescent, Metal, Pearl, Rubber, Shine, Silk), `Dinzee's Pearl Matcaps` (13 PNGs)
